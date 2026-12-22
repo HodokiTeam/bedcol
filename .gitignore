@@ -1,0 +1,18 @@
+# Material de trabalho do kit (não vai para o site público)
+CLAUDE.md
+PROMPT-CLAUDE-CODE.md
+PROMPTS-IMAGENS-CHATGPT.md
+referencias/
+design/
+conteudo/
+assets/img/LEIA-ME.md
+
+# Imagens que o site já não usa (ficam só no computador)
+assets/img/colchao-original.webp
+assets/img/hero-colchao-nuvens.webp
+assets/img/fabrico-costura-maos.webp
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
